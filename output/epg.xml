@@ -3,535 +3,573 @@
   <channel id="tv3">
     <display-name>TV3</display-name>
   </channel>
-  <programme start="20261209060000 +0200" stop="20261209080000 +0200" channel="tv3">
+  <programme start="20261210060000 +0200" stop="20261210080000 +0200" channel="tv3">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261209080000 +0200" stop="20261209102900 +0200" channel="tv3">
+  <programme start="20261210080000 +0200" stop="20261210102900 +0200" channel="tv3">
     <title lang="ca">Matins</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/1/3/1758135175231_326x184.jpg"/>
   </programme>
-  <programme start="20261209102900 +0200" stop="20261209135400 +0200" channel="tv3">
+  <programme start="20261210102900 +0200" stop="20261210135500 +0200" channel="tv3">
     <title lang="ca">Tot es mou</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1747046914351_326x184.jpg"/>
   </programme>
-  <programme start="20261209135400 +0200" stop="20261209143000 +0200" channel="tv3">
+  <programme start="20261210135500 +0200" stop="20261210143000 +0200" channel="tv3">
     <title lang="ca">Telenotícies comarques</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1758133761768_326x184.jpg"/>
   </programme>
-  <programme start="20261209143000 +0200" stop="20261209153100 +0200" channel="tv3">
+  <programme start="20261210143000 +0200" stop="20261210153700 +0200" channel="tv3">
     <title lang="ca">Telenotícies migdia</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1758133761768_326x184.jpg"/>
   </programme>
-  <programme start="20261209153100 +0200" stop="20261209155100 +0200" channel="tv3">
+  <programme start="20261210153700 +0200" stop="20261210160100 +0200" channel="tv3">
     <title lang="ca">Cuines</title>
-    <desc lang="ca">Cucurutxo de xocolata blanca</desc>
+    <desc lang="ca">Briox de galta de vedella</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/9/1698155238490_326x184.jpg"/>
   </programme>
-  <programme start="20261209155100 +0200" stop="20261209160000 +0200" channel="tv3">
+  <programme start="20261210160100 +0200" stop="20261210160900 +0200" channel="tv3">
     <title lang="ca">Cuines</title>
-    <desc lang="ca">Bacallà a la llauna amb mandarina</desc>
+    <desc lang="ca">Remolada de raves i recuit</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/9/1698155238490_326x184.jpg"/>
   </programme>
-  <programme start="20261209160000 +0200" stop="20261209164100 +0200" channel="tv3">
+  <programme start="20261210160900 +0200" stop="20261210164700 +0200" channel="tv3">
     <title lang="ca">Com si fos ahir</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1676977929474_326x184.jpg"/>
   </programme>
-  <programme start="20261209164100 +0200" stop="20261209172800 +0200" channel="tv3">
+  <programme start="20261210164700 +0200" stop="20261210173500 +0200" channel="tv3">
     <title lang="ca">El paradís de les senyores</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/3/3/1715696617833_326x184.jpg"/>
   </programme>
-  <programme start="20261209172800 +0200" stop="20261209193000 +0200" channel="tv3">
+  <programme start="20261210173500 +0200" stop="20261210191300 +0200" channel="tv3">
     <title lang="ca">La Selva</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/4/1/1725541911214_326x184.jpg"/>
   </programme>
-  <programme start="20261209193000 +0200" stop="20261209210000 +0200" channel="tv3">
-    <title lang="ca">Gala</title>
-    <desc lang="ca">Gala Blaugrana Solidària</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951_326x184.jpg"/>
+  <programme start="20261210191300 +0200" stop="20261210201500 +0200" channel="tv3">
+    <title lang="ca">Atrapa'm si pots</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/3/1700643646439_326x184.jpg"/>
   </programme>
-  <programme start="20261209210000 +0200" stop="20261209220600 +0200" channel="tv3">
+  <programme start="20261210201500 +0200" stop="20261210210000 +0200" channel="tv3">
+    <title lang="ca">Està passant</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/7/6/1757052591567_326x184.jpg"/>
+  </programme>
+  <programme start="20261210210000 +0200" stop="20261210220500 +0200" channel="tv3">
     <title lang="ca">Telenotícies vespre</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1758133761768_326x184.jpg"/>
   </programme>
-  <programme start="20261209220600 +0200" stop="20261209233100 +0200" channel="tv3">
-    <title lang="ca">Joc de cartes</title>
-    <desc lang="ca">El millor concursant amb caràcter de Girona</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/8/4/1795698428848_326x184.jpg"/>
+  <programme start="20261210220500 +0200" stop="20261210224500 +0200" channel="tv3">
+    <title lang="ca">Polònia</title>
+    <desc lang="ca">Salvador Illa torna a culpar Espanya, a "Polònia"</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/4/1789742207649_326x184.jpg"/>
   </programme>
-  <programme start="20261209233100 +0200" stop="20261210004500 +0200" channel="tv3">
-    <title lang="ca">Joc de cartes</title>
-    <desc lang="ca">El millor restaurant d'especialitat de Girona</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/8/4/1795698428848_326x184.jpg"/>
+  <programme start="20261210224500 +0200" stop="20261210230400 +0200" channel="tv3">
+    <title lang="ca">Crackòvia</title>
+    <desc lang="ca">El Barça-City sense Lamine Yamal i amb King Haaland</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/7/4/1792415579747_326x184.jpg"/>
   </programme>
-  <programme start="20261210004500 +0200" stop="20261210023300 +0200" channel="tv3">
+  <programme start="20261210230400 +0200" stop="20261210234700 +0200" channel="tv3">
+    <title lang="ca">APM?</title>
+    <desc lang="ca">Nerea Sanfe, infiltrada a «La Renaixença» amb Joel Díaz de còmplice</desc>
+    <icon src="https://img.3cat.cat/multimedia/png/7/3/1694788403037_326x184.png"/>
+  </programme>
+  <programme start="20261210234700 +0200" stop="20261211003500 +0200" channel="tv3">
+    <title lang="ca">Nervi</title>
+    <desc lang="ca">Qui és el teu mirall? Amb Àngels Gonyalons</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/4/1791196851941_326x184.jpg"/>
+  </programme>
+  <programme start="20261211003500 +0200" stop="20261211022000 +0200" channel="tv3">
     <title lang="ca">Mésnit</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/7/2/1758101367527_326x184.jpg"/>
   </programme>
-  <programme start="20261210023300 +0200" stop="20261210040000 +0200" channel="tv3">
+  <programme start="20261211022000 +0200" stop="20261211040000 +0200" channel="tv3">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261210040000 +0200" stop="20261210045900 +0200" channel="tv3">
+  <programme start="20261211040000 +0200" stop="20261211045900 +0200" channel="tv3">
     <title lang="ca">Blues a l'estudi</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/3/8/1743747475683_326x184.jpg"/>
   </programme>
-  <programme start="20261210045900 +0200" stop="20261210055900 +0200" channel="tv3">
+  <programme start="20261211045900 +0200" stop="20261211055900 +0200" channel="tv3">
     <title lang="ca">Jazz a l'estudi</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/6/5/1478775315856_326x184.jpg"/>
   </programme>
   <channel id="c33">
     <display-name>33</display-name>
   </channel>
-  <programme start="20261209060100 +0200" stop="20261209060400 +0200" channel="c33">
+  <programme start="20261210060000 +0200" stop="20261210060300 +0200" channel="c33">
     <title lang="ca">Sense títol</title>
-    <desc lang="ca">Intana - Què vols de mi</desc>
+    <desc lang="ca">Maria Jacobs - Sempre tornes</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1576838356420_326x184.jpg"/>
   </programme>
-  <programme start="20261209060400 +0200" stop="20261209060700 +0200" channel="c33">
+  <programme start="20261210060300 +0200" stop="20261210060700 +0200" channel="c33">
     <title lang="ca">Sense títol</title>
-    <desc lang="ca">Magalí Sare - Inframon</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1576838356420_326x184.jpg"/>
   </programme>
-  <programme start="20261209060700 +0200" stop="20261209064000 +0200" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <desc lang="ca">Homeopatia: creença o evidència</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/9/1415289086595_326x184.jpg"/>
+  <programme start="20261210060700 +0200" stop="20261210060800 +0200" channel="c33">
+    <title lang="ca">Sense títol</title>
+    <desc lang="ca">Willfree &amp; Good Jan - Va calla</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1576838356420_326x184.jpg"/>
   </programme>
-  <programme start="20261209064000 +0200" stop="20261209071200 +0200" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/9/1415289086595_326x184.jpg"/>
-  </programme>
-  <programme start="20261209071200 +0200" stop="20261209073900 +0200" channel="c33">
+  <programme start="20261210060800 +0200" stop="20261210063600 +0200" channel="c33">
     <title lang="ca">Quèquicom</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/5/9/1415289086595_326x184.jpg"/>
   </programme>
-  <programme start="20261209073900 +0200" stop="20261209082600 +0200" channel="c33">
+  <programme start="20261210063600 +0200" stop="20261210070200 +0200" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <desc lang="ca">Piscines, clor i salut</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/5/9/1415289086595_326x184.jpg"/>
+  </programme>
+  <programme start="20261210070200 +0200" stop="20261210072800 +0200" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/5/9/1415289086595_326x184.jpg"/>
+  </programme>
+  <programme start="20261210072800 +0200" stop="20261210081500 +0200" channel="c33">
     <title lang="ca">El Foraster</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/9/1767695878490_326x184.jpg"/>
   </programme>
-  <programme start="20261209082600 +0200" stop="20261209092000 +0200" channel="c33">
+  <programme start="20261210081500 +0200" stop="20261210090900 +0200" channel="c33">
     <title lang="ca">Katalonski</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1519730971968_326x184.jpg"/>
   </programme>
-  <programme start="20261209092000 +0200" stop="20261209094700 +0200" channel="c33">
+  <programme start="20261210090900 +0200" stop="20261210093600 +0200" channel="c33">
     <title lang="ca">Viure als Pirineus</title>
-    <desc lang="ca">Una empresària dels Pirineus (Tardor - Hivern)</desc>
+    <desc lang="ca">Un fotògraf dels Pirineus (Primavera - Estiu)</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/7/8/1462284734487_326x184.jpg"/>
   </programme>
-  <programme start="20261209094700 +0200" stop="20261209101400 +0200" channel="c33">
+  <programme start="20261210093600 +0200" stop="20261210100200 +0200" channel="c33">
     <title lang="ca">Viure als Pirineus</title>
-    <desc lang="ca">Uns pastors dels Pirineus (Tardor - Hivern)</desc>
+    <desc lang="ca">Un batlle dels Pirineus (Primavera - Estiu)</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/7/8/1462284734487_326x184.jpg"/>
   </programme>
-  <programme start="20261209101400 +0200" stop="20261209110200 +0200" channel="c33">
+  <programme start="20261210100200 +0200" stop="20261210105200 +0200" channel="c33">
     <title lang="ca">This Is Art</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/7/7/1511187919377_326x184.jpg"/>
   </programme>
-  <programme start="20261209110200 +0200" stop="20261209113100 +0200" channel="c33">
+  <programme start="20261210105200 +0200" stop="20261210111900 +0200" channel="c33">
     <title lang="ca">Òpera en texans</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/5/1651668330559_326x184.jpg"/>
   </programme>
-  <programme start="20261209113100 +0200" stop="20261209115600 +0200" channel="c33">
+  <programme start="20261210111900 +0200" stop="20261210114500 +0200" channel="c33">
     <title lang="ca">Boscos</title>
-    <desc lang="ca">Boscos de Pi Blanc (Montserrat)</desc>
+    <desc lang="ca">Boscos d'Alzina (Collserola)</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/3/1553164780339_326x184.jpg"/>
   </programme>
-  <programme start="20261209115600 +0200" stop="20261209122100 +0200" channel="c33">
+  <programme start="20261210114500 +0200" stop="20261210120900 +0200" channel="c33">
     <title lang="ca">Boscos</title>
-    <desc lang="ca">Boscos de Castanyer (Prades)</desc>
+    <desc lang="ca">Boscos d'Avets (Vall d'Aran)</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/3/1553164780339_326x184.jpg"/>
   </programme>
-  <programme start="20261209122100 +0200" stop="20261209131400 +0200" channel="c33">
+  <programme start="20261210120900 +0200" stop="20261210130200 +0200" channel="c33">
     <title lang="ca">Atrapa'm si pots</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/3/1700643646439_326x184.jpg"/>
   </programme>
-  <programme start="20261209131400 +0200" stop="20261209140700 +0200" channel="c33">
+  <programme start="20261210130200 +0200" stop="20261210135500 +0200" channel="c33">
     <title lang="ca">Atrapa'm si pots</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/3/1700643646439_326x184.jpg"/>
   </programme>
-  <programme start="20261209140700 +0200" stop="20261209145400 +0200" channel="c33">
+  <programme start="20261210135500 +0200" stop="20261210144200 +0200" channel="c33">
+    <title lang="ca">Sense títol</title>
+    <desc lang="ca">L'escombreta del vàter</desc>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
+  </programme>
+  <programme start="20261210144200 +0200" stop="20261210152800 +0200" channel="c33">
     <title lang="ca">Sense títol</title>
     <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261209145400 +0200" stop="20261209154100 +0200" channel="c33">
-    <title lang="ca">Sense títol</title>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
-  </programme>
-  <programme start="20261209154100 +0200" stop="20261209161400 +0200" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <desc lang="ca">Loteria, l'atzar en joc.</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/9/1415289086595_326x184.jpg"/>
-  </programme>
-  <programme start="20261209161400 +0200" stop="20261209164100 +0200" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <desc lang="ca">Quèquicom i... la geologia, 1a part</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/9/1415289086595_326x184.jpg"/>
-  </programme>
-  <programme start="20261209164100 +0200" stop="20261209171300 +0200" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/9/1415289086595_326x184.jpg"/>
-  </programme>
-  <programme start="20261209171300 +0200" stop="20261209173200 +0200" channel="c33">
-    <title lang="ca">Les Feres</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/9/1714484312199_326x184.jpg"/>
-  </programme>
-  <programme start="20261209173200 +0200" stop="20261209182400 +0200" channel="c33">
+  <programme start="20261210152800 +0200" stop="20261210162000 +0200" channel="c33">
     <title lang="ca">Viure amb els volcans</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/2/5/1754553557552_326x184.jpg"/>
   </programme>
-  <programme start="20261209182400 +0200" stop="20261209191600 +0200" channel="c33">
+  <programme start="20261210162000 +0200" stop="20261210171200 +0200" channel="c33">
     <title lang="ca">Viure amb els volcans</title>
     <desc lang="ca">Els guardians dels volcans</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/2/5/1754553557552_326x184.jpg"/>
   </programme>
-  <programme start="20261209191600 +0200" stop="20261209200800 +0200" channel="c33">
-    <title lang="ca">Sense títol</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/2/1783932639827.jpg"/>
+  <programme start="20261210171200 +0200" stop="20261210174400 +0200" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <desc lang="ca">La travessa de l'Estret de Gibraltar</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/5/9/1415289086595_326x184.jpg"/>
   </programme>
-  <programme start="20261209200800 +0200" stop="20261209210200 +0200" channel="c33">
-    <title lang="ca">Sense títol</title>
-    <desc lang="ca">Els primers sis mesos al poder</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/2/1783932639827.jpg"/>
+  <programme start="20261210174400 +0200" stop="20261210175900 +0200" channel="c33">
+    <title lang="ca">Les Feres</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/9/1714484312199_326x184.jpg"/>
   </programme>
-  <programme start="20261209210200 +0200" stop="20261209213200 +0200" channel="c33">
+  <programme start="20261210175900 +0200" stop="20261210182500 +0200" channel="c33">
+    <title lang="ca">Volcans i homes</title>
+    <desc lang="ca">Les illes Canàries. Els prodigis de l'enginy</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/5/1767968830353_326x184.jpg"/>
+  </programme>
+  <programme start="20261210182500 +0200" stop="20261210185100 +0200" channel="c33">
+    <title lang="ca">Volcans i homes</title>
+    <desc lang="ca">Cap Verd. Els irreductibles del cràter</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/5/1767968830353_326x184.jpg"/>
+  </programme>
+  <programme start="20261210185100 +0200" stop="20261210191700 +0200" channel="c33">
+    <title lang="ca">Volcans i homes</title>
+    <desc lang="ca">El mont Fuji. Una tradició japonesa</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/5/1767968830353_326x184.jpg"/>
+  </programme>
+  <programme start="20261210191700 +0200" stop="20261210194300 +0200" channel="c33">
+    <title lang="ca">Volcans i homes</title>
+    <desc lang="ca">Aogashima. Els secrets de l'illa perduda</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/5/1767968830353_326x184.jpg"/>
+  </programme>
+  <programme start="20261210194300 +0200" stop="20261210200900 +0200" channel="c33">
+    <title lang="ca">Volcans i homes</title>
+    <desc lang="ca">Els Nevados de Chillán. Pistes d'esquí sobre el volcà</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/5/1767968830353_326x184.jpg"/>
+  </programme>
+  <programme start="20261210200900 +0200" stop="20261210210200 +0200" channel="c33">
+    <title lang="ca">El gran camí</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/9/1757931135090_326x184.jpg"/>
+  </programme>
+  <programme start="20261210210200 +0200" stop="20261210213900 +0200" channel="c33">
     <title lang="ca">Jet lag</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/8/1587473163580_326x184.jpg"/>
   </programme>
-  <programme start="20261209213200 +0200" stop="20261209220000 +0200" channel="c33">
+  <programme start="20261210213900 +0200" stop="20261210220600 +0200" channel="c33">
     <title lang="ca">Jet lag</title>
+    <desc lang="ca">Quin pal em fotrà hisenda</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/8/1587473163580_326x184.jpg"/>
   </programme>
-  <programme start="20261209220000 +0200" stop="20261209225200 +0200" channel="c33">
+  <programme start="20261210220600 +0200" stop="20261210225700 +0200" channel="c33">
     <title lang="ca">Sense títol</title>
     <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261209225200 +0200" stop="20261209234300 +0200" channel="c33">
-    <title lang="ca">Sense títol</title>
-    <desc lang="ca">La nit dels ganivets llargs</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/2/1783932639827.jpg"/>
+  <programme start="20261210225700 +0200" stop="20261210233700 +0200" channel="c33">
+    <title lang="ca">Nervi</title>
+    <desc lang="ca">Qui és el teu mirall? Amb Àngels Gonyalons</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/4/1791196851941_326x184.jpg"/>
   </programme>
-  <programme start="20261209234300 +0200" stop="20261210003300 +0200" channel="c33">
+  <programme start="20261210233700 +0200" stop="20261211013500 +0200" channel="c33">
     <title lang="ca">Sense títol</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/2/1783932639827.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/2/1753543545629.jpg"/>
   </programme>
-  <programme start="20261210003300 +0200" stop="20261210024100 +0200" channel="c33">
+  <programme start="20261211013500 +0200" stop="20261211034100 +0200" channel="c33">
     <title lang="ca">Sense títol</title>
-    <icon src="/_resources/icones/corporatiu/blanc/mes.svg?v=3.2612.1"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/6/4/1781515208446.jpg"/>
   </programme>
-  <programme start="20261210024100 +0200" stop="20261210030400 +0200" channel="c33">
+  <programme start="20261211034100 +0200" stop="20261211040400 +0200" channel="c33">
+    <title lang="ca">Roni</title>
+    <desc lang="ca">Em cago en l'art conceptual</desc>
+    <icon src="https://img.3cat.cat/multimedia/png/1/3/1699282356931_326x184.png"/>
+  </programme>
+  <programme start="20261211040400 +0200" stop="20261211042800 +0200" channel="c33">
     <title lang="ca">Roni</title>
     <icon src="https://img.3cat.cat/multimedia/png/1/3/1699282356931_326x184.png"/>
   </programme>
-  <programme start="20261210030400 +0200" stop="20261210032700 +0200" channel="c33">
-    <title lang="ca">Roni</title>
-    <desc lang="ca">El quadern secret de Picasso</desc>
-    <icon src="https://img.3cat.cat/multimedia/png/1/3/1699282356931_326x184.png"/>
-  </programme>
-  <programme start="20261210032700 +0200" stop="20261210034900 +0200" channel="c33">
-    <title lang="ca">Roni</title>
-    <desc lang="ca">L'infern dels artistes</desc>
-    <icon src="https://img.3cat.cat/multimedia/png/1/3/1699282356931_326x184.png"/>
-  </programme>
-  <programme start="20261210034900 +0200" stop="20261210043900 +0200" channel="c33">
-    <title lang="ca">This Is Art</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/7/1511187919377_326x184.jpg"/>
-  </programme>
-  <programme start="20261210043900 +0200" stop="20261210052600 +0200" channel="c33">
+  <programme start="20261211042800 +0200" stop="20261211051400 +0200" channel="c33">
     <title lang="ca">Sense títol</title>
+    <desc lang="ca">Millors moments - setmana 13</desc>
     <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261210052600 +0200" stop="20261210053200 +0200" channel="c33">
+  <programme start="20261211051400 +0200" stop="20261211053500 +0200" channel="c33">
+    <title lang="ca">Les Feres</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/9/1714484312199_326x184.jpg"/>
+  </programme>
+  <programme start="20261211053500 +0200" stop="20261211054300 +0200" channel="c33">
     <title lang="ca">Gran!</title>
-    <desc lang="ca">"Núria Feliu amb Tete Montoliu"</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1714398255920_326x184.jpg"/>
   </programme>
-  <programme start="20261210053200 +0200" stop="20261210054200 +0200" channel="c33">
-    <title lang="ca">Gran!</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1714398255920_326x184.jpg"/>
-  </programme>
-  <programme start="20261210054200 +0200" stop="20261210054700 +0200" channel="c33">
+  <programme start="20261211054300 +0200" stop="20261211054800 +0200" channel="c33">
     <title lang="ca">Xarxa Natura</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1779099335763_326x184.jpg"/>
   </programme>
-  <programme start="20261210054700 +0200" stop="20261210055300 +0200" channel="c33">
-    <title lang="ca">Xarxa Natura</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1779099335763_326x184.jpg"/>
-  </programme>
-  <programme start="20261210055300 +0200" stop="20261210065300 +0200" channel="c33">
+  <programme start="20261211054800 +0200" stop="20261211064800 +0200" channel="c33">
     <title lang="ca">Xarxa Natura</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1779099335763_326x184.jpg"/>
   </programme>
   <channel id="3catinfo">
     <display-name>3CatInfo</display-name>
   </channel>
-  <programme start="20261209060000 +0200" stop="20261209080000 +0200" channel="3catinfo">
+  <programme start="20261210060000 +0200" stop="20261210080000 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261209080000 +0200" stop="20261209103000 +0200" channel="3catinfo">
+  <programme start="20261210080000 +0200" stop="20261210103000 +0200" channel="3catinfo">
     <title lang="ca">Matins</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/1/3/1758135175231_326x184.jpg"/>
   </programme>
-  <programme start="20261209103000 +0200" stop="20261209123000 +0200" channel="3catinfo">
+  <programme start="20261210103000 +0200" stop="20261210120000 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261209123000 +0200" stop="20261209133000 +0200" channel="3catinfo">
-    <title lang="ca">Roda de premsa posterior al Consell Executiu</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/1/6/1741880501061_326x184.jpg"/>
-  </programme>
-  <programme start="20261209133000 +0200" stop="20261209135500 +0200" channel="3catinfo">
+  <programme start="20261210120000 +0200" stop="20261210135500 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261209135500 +0200" stop="20261209143000 +0200" channel="3catinfo">
+  <programme start="20261210135500 +0200" stop="20261210143000 +0200" channel="3catinfo">
     <title lang="ca">Telenotícies comarques</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1758133761768_326x184.jpg"/>
   </programme>
-  <programme start="20261209143000 +0200" stop="20261209153000 +0200" channel="3catinfo">
+  <programme start="20261210143000 +0200" stop="20261210153000 +0200" channel="3catinfo">
     <title lang="ca">Telenotícies migdia</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1758133761768_326x184.jpg"/>
   </programme>
-  <programme start="20261209153000 +0200" stop="20261209160000 +0200" channel="3catinfo">
+  <programme start="20261210153000 +0200" stop="20261210160000 +0200" channel="3catinfo">
     <title lang="ca">3CatInfo en aranès</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/6/0/1759143946006_326x184.jpg"/>
   </programme>
-  <programme start="20261209160000 +0200" stop="20261209170000 +0200" channel="3catinfo">
+  <programme start="20261210160000 +0200" stop="20261210170000 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261209170000 +0200" stop="20261209183000 +0200" channel="3catinfo">
+  <programme start="20261210170000 +0200" stop="20261210183000 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261209183000 +0200" stop="20261209200000 +0200" channel="3catinfo">
+  <programme start="20261210183000 +0200" stop="20261210200000 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261209200000 +0200" stop="20261209210000 +0200" channel="3catinfo">
+  <programme start="20261210200000 +0200" stop="20261210210000 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261209210000 +0200" stop="20261209220500 +0200" channel="3catinfo">
+  <programme start="20261210210000 +0200" stop="20261210220500 +0200" channel="3catinfo">
     <title lang="ca">Telenotícies vespre</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1758133761768_326x184.jpg"/>
   </programme>
-  <programme start="20261209220500 +0200" stop="20261210000000 +0200" channel="3catinfo">
+  <programme start="20261210220500 +0200" stop="20261211000000 +0200" channel="3catinfo">
     <title lang="ca">Mésnit</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/7/2/1758101367527_326x184.jpg"/>
   </programme>
-  <programme start="20261210000000 +0200" stop="20261210003000 +0200" channel="3catinfo">
+  <programme start="20261211000000 +0200" stop="20261211003000 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261210003000 +0200" stop="20261210010000 +0200" channel="3catinfo">
+  <programme start="20261211003000 +0200" stop="20261211010000 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261210010000 +0200" stop="20261210020000 +0200" channel="3catinfo">
+  <programme start="20261211010000 +0200" stop="20261211020000 +0200" channel="3catinfo">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>Esport3</display-name>
   </channel>
-  <programme start="20261209064900 +0200" stop="20261209081600 +0200" channel="esport3">
-    <title lang="ca">Zona Champions</title>
-    <desc lang="ca">Post Barça-M. City / J6</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/2/1726467451125_326x184.jpg"/>
+  <programme start="20261210064300 +0200" stop="20261210070500 +0200" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/8/1758883283889_326x184.jpg"/>
   </programme>
-  <programme start="20261209081600 +0200" stop="20261209100600 +0200" channel="esport3">
-    <title lang="ca">Futbol</title>
-    <desc lang="ca">FC Barcelona-RCD Espanyol / Lliga F / J13</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/2/9/1697733383292_326x184.jpg"/>
+  <programme start="20261210070500 +0200" stop="20261210083800 +0200" channel="esport3">
+    <title lang="ca">Onze</title>
+    <desc lang="ca">Cop d'autoritat a Europa; pendents de la Champions i "El predicador"</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/7/6/1689084008067_326x184.jpg"/>
   </programme>
-  <programme start="20261209100600 +0200" stop="20261209105100 +0200" channel="esport3">
-    <title lang="ca">Arxipèlag blau</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/0/9/1722354487290_326x184.jpg"/>
-  </programme>
-  <programme start="20261209105100 +0200" stop="20261209112600 +0200" channel="esport3">
-    <title lang="ca">GR Pirineus</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/2/1697637096729_326x184.jpg"/>
-  </programme>
-  <programme start="20261209112600 +0200" stop="20261209113200 +0200" channel="esport3">
-    <title lang="ca">Xarxa Natura</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1779099335763_326x184.jpg"/>
-  </programme>
-  <programme start="20261209113200 +0200" stop="20261209130000 +0200" channel="esport3">
-    <title lang="ca">Zona Champions</title>
-    <desc lang="ca">Post Barça-M. City / J6</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/2/1726467451125_326x184.jpg"/>
-  </programme>
-  <programme start="20261209130000 +0200" stop="20261209150700 +0200" channel="esport3">
-    <title lang="ca">Esport Club</title>
-    <desc lang="ca">Barça-City, Sergey Hernàndez i les Finals de Pàdel</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/0/3/1630912974030_326x184.jpg"/>
-  </programme>
-  <programme start="20261209150700 +0200" stop="20261209153400 +0200" channel="esport3">
-    <title lang="ca">Catalunya des de l'aire</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/7/1717678980879_326x184.jpg"/>
-  </programme>
-  <programme start="20261209153400 +0200" stop="20261209162700 +0200" channel="esport3">
-    <title lang="ca">Sense títol</title>
-    <desc lang="ca">Invasors de l'Everest</desc>
-    <icon src="/_resources/icones/corporatiu/blanc/mes.svg?v=3.2612.1"/>
-  </programme>
-  <programme start="20261209162700 +0200" stop="20261209171900 +0200" channel="esport3">
-    <title lang="ca">Sense títol</title>
-    <icon src="/_resources/icones/corporatiu/blanc/mes.svg?v=3.2612.1"/>
-  </programme>
-  <programme start="20261209171900 +0200" stop="20261209172600 +0200" channel="esport3">
-    <title lang="ca">Xarxa Natura</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1779099335763_326x184.jpg"/>
-  </programme>
-  <programme start="20261209172600 +0200" stop="20261209175800 +0200" channel="esport3">
-    <title lang="ca">La frontal</title>
-    <desc lang="ca">El CE Unió 10 Terrassa, passió pel futbol sala</desc>
-    <icon src="https://img.3cat.cat/multimedia/png/1/1/1794926584711_326x184.png"/>
-  </programme>
-  <programme start="20261209175800 +0200" stop="20261209190000 +0200" channel="esport3">
-    <title lang="ca">Esport Club</title>
-    <desc lang="ca">Barça-City, Sergey Hernàndez i les Finals de Pàdel</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/0/3/1630912974030_326x184.jpg"/>
-  </programme>
-  <programme start="20261209190000 +0200" stop="20261209203000 +0200" channel="esport3">
-    <title lang="ca">Tot Costa</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/3/7/1773845070973_326x184.jpg"/>
-  </programme>
-  <programme start="20261209203000 +0200" stop="20261209221600 +0200" channel="esport3">
+  <programme start="20261210083800 +0200" stop="20261210100600 +0200" channel="esport3">
     <title lang="ca">Handbol</title>
     <desc lang="ca">Barça-SC Magdeburg / EHF Champions / Main Round J4</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/4/2/1647958082724_326x184.jpg"/>
   </programme>
-  <programme start="20261209221600 +0200" stop="20261209230000 +0200" channel="esport3">
-    <title lang="ca">Gales esportives</title>
-    <desc lang="ca">Gala Blaugrana Solidària</desc>
+  <programme start="20261210100600 +0200" stop="20261210104900 +0200" channel="esport3">
+    <title lang="ca">Arxipèlag blau</title>
+    <desc lang="ca">Fons circalitorals poc profunds</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/9/1722354487290_326x184.jpg"/>
+  </programme>
+  <programme start="20261210104900 +0200" stop="20261210111400 +0200" channel="esport3">
+    <title lang="ca">Catalunya salvatge</title>
+    <desc lang="ca">Ecosistemes de Catalunya</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/5/4/1717587057145_326x184.jpg"/>
+  </programme>
+  <programme start="20261210111400 +0200" stop="20261210112000 +0200" channel="esport3">
+    <title lang="ca">Xarxa Natura</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1779099335763_326x184.jpg"/>
+  </programme>
+  <programme start="20261210112000 +0200" stop="20261210112700 +0200" channel="esport3">
+    <title lang="ca">Xarxa Natura</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1779099335763_326x184.jpg"/>
+  </programme>
+  <programme start="20261210112700 +0200" stop="20261210130000 +0200" channel="esport3">
+    <title lang="ca">Onze</title>
+    <desc lang="ca">Cop d'autoritat a Europa; pendents de la Champions i "El predicador"</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/7/6/1689084008067_326x184.jpg"/>
+  </programme>
+  <programme start="20261210130000 +0200" stop="20261210150500 +0200" channel="esport3">
+    <title lang="ca">Esport Club</title>
+    <desc lang="ca">A un punt de vuitens, Marc Paré, pàdel i tertúlia</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/3/1630912974030_326x184.jpg"/>
+  </programme>
+  <programme start="20261210150500 +0200" stop="20261210153500 +0200" channel="esport3">
+    <title lang="ca">Catalunya des de l'aire</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/7/1717678980879_326x184.jpg"/>
+  </programme>
+  <programme start="20261210153500 +0200" stop="20261210162800 +0200" channel="esport3">
+    <title lang="ca">Les latituds del canvi</title>
+    <desc lang="ca">Les latituds del canvi</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/8/1/1711461291718_326x184.jpg"/>
+  </programme>
+  <programme start="20261210162800 +0200" stop="20261210164400 +0200" channel="esport3">
+    <title lang="ca">Thalassa curts</title>
+    <desc lang="ca">Vaixells per al futur</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/8/3/1414667576138_326x184.jpg"/>
+  </programme>
+  <programme start="20261210164400 +0200" stop="20261210170000 +0200" channel="esport3">
+    <title lang="ca">Top gols La Lliga</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951_326x184.jpg"/>
   </programme>
-  <programme start="20261209230000 +0200" stop="20261210003100 +0200" channel="esport3">
+  <programme start="20261210170000 +0200" stop="20261210184700 +0200" channel="esport3">
+    <title lang="ca">Pàdel</title>
+    <desc lang="ca">Pàdel Premier Sant Jordi / 2n quarts de final femení</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951_326x184.jpg"/>
+  </programme>
+  <programme start="20261210184700 +0200" stop="20261210202700 +0200" channel="esport3">
+    <title lang="ca">Pàdel</title>
+    <desc lang="ca">Pàdel Premier Sant Jordi / 2n quarts de final masculí</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951_326x184.jpg"/>
+  </programme>
+  <programme start="20261210202700 +0200" stop="20261210211800 +0200" channel="esport3">
+    <title lang="ca">Tot Costa</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/7/1773845070973_326x184.jpg"/>
+  </programme>
+  <programme start="20261210211800 +0200" stop="20261210224500 +0200" channel="esport3">
+    <title lang="ca">Pàdel</title>
+    <desc lang="ca">Pàdel Premier Sant Jordi / 2n quarts de final masculí</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951_326x184.jpg"/>
+  </programme>
+  <programme start="20261210224500 +0200" stop="20261210230000 +0200" channel="esport3">
+    <title lang="ca">Temps de neu</title>
+    <desc lang="ca">De les primeres esquiades a l'espectacle del freeride</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/5/4/1702303979445_326x184.jpg"/>
+  </programme>
+  <programme start="20261210230000 +0200" stop="20261211003100 +0200" channel="esport3">
     <title lang="ca">Onze</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/7/6/1689084008067_326x184.jpg"/>
   </programme>
-  <programme start="20261210003100 +0200" stop="20261210004800 +0200" channel="esport3">
+  <programme start="20261211003100 +0200" stop="20261211005000 +0200" channel="esport3">
     <title lang="ca">3CatInfo Esports</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/8/1758883283889_326x184.jpg"/>
   </programme>
-  <programme start="20261210004800 +0200" stop="20261210021900 +0200" channel="esport3">
+  <programme start="20261211005000 +0200" stop="20261211022100 +0200" channel="esport3">
     <title lang="ca">Onze</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/7/6/1689084008067_326x184.jpg"/>
   </programme>
-  <programme start="20261210021900 +0200" stop="20261210023600 +0200" channel="esport3">
+  <programme start="20261211022100 +0200" stop="20261211024000 +0200" channel="esport3">
     <title lang="ca">3CatInfo Esports</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/8/1758883283889_326x184.jpg"/>
   </programme>
-  <programme start="20261210023600 +0200" stop="20261210041800 +0200" channel="esport3">
-    <title lang="ca">Bàsquet</title>
-    <desc lang="ca">Ratiopharm Ulm-Kids&amp;Us Manresa / Eurocup / J9</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/2/1647942883529_326x184.jpg"/>
+  <programme start="20261211024000 +0200" stop="20261211041100 +0200" channel="esport3">
+    <title lang="ca">Tot Costa</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/7/1773845070973_326x184.jpg"/>
   </programme>
-  <programme start="20261210041800 +0200" stop="20261210051800 +0200" channel="esport3">
-    <title lang="ca">Bàsquet</title>
-    <desc lang="ca">Zastal Zielona-FIATC Girona / Fiba Europe Cup / J8</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/2/1647942883529_326x184.jpg"/>
+  <programme start="20261211041100 +0200" stop="20261211042900 +0200" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/8/1758883283889_326x184.jpg"/>
+  </programme>
+  <programme start="20261211042900 +0200" stop="20261211045400 +0200" channel="esport3">
+    <title lang="ca">E3</title>
+    <desc lang="ca">Monster Jam / Anaheim 1 / 1</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951_326x184.jpg"/>
+  </programme>
+  <programme start="20261211045400 +0200" stop="20261211052000 +0200" channel="esport3">
+    <title lang="ca">E3</title>
+    <desc lang="ca">Monster Jam / Anaheim 2 / 2</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951_326x184.jpg"/>
+  </programme>
+  <programme start="20261211052000 +0200" stop="20261211054700 +0200" channel="esport3">
+    <title lang="ca">Top gols La Lliga</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951_326x184.jpg"/>
+  </programme>
+  <programme start="20261211054700 +0200" stop="20261211064700 +0200" channel="esport3">
+    <title lang="ca">Pitch&amp;Cat</title>
+    <desc lang="ca">El pitch&amp;putt català s'uneix en favor de La Marató</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/2/1/1728479582412_326x184.jpg"/>
   </programme>
   <channel id="tv3cat">
     <display-name>TV3Cat</display-name>
   </channel>
-  <programme start="20261209060000 +0200" stop="20261209080000 +0200" channel="tv3cat">
+  <programme start="20261210060000 +0200" stop="20261210080000 +0200" channel="tv3cat">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261209080000 +0200" stop="20261209103000 +0200" channel="tv3cat">
+  <programme start="20261210080000 +0200" stop="20261210103000 +0200" channel="tv3cat">
     <title lang="ca">Matins</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/1/3/1758135175231_326x184.jpg"/>
   </programme>
-  <programme start="20261209103000 +0200" stop="20261209135500 +0200" channel="tv3cat">
+  <programme start="20261210103000 +0200" stop="20261210135500 +0200" channel="tv3cat">
     <title lang="ca">Tot es mou</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/1/5/1747046914351_326x184.jpg"/>
   </programme>
-  <programme start="20261209135500 +0200" stop="20261209143000 +0200" channel="tv3cat">
+  <programme start="20261210135500 +0200" stop="20261210143000 +0200" channel="tv3cat">
     <title lang="ca">Telenotícies comarques</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1758133761768_326x184.jpg"/>
   </programme>
-  <programme start="20261209143000 +0200" stop="20261209153000 +0200" channel="tv3cat">
+  <programme start="20261210143000 +0200" stop="20261210153000 +0200" channel="tv3cat">
     <title lang="ca">Telenotícies migdia</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1758133761768_326x184.jpg"/>
   </programme>
-  <programme start="20261209153000 +0200" stop="20261209155000 +0200" channel="tv3cat">
+  <programme start="20261210153000 +0200" stop="20261210155300 +0200" channel="tv3cat">
     <title lang="ca">Cuines</title>
-    <desc lang="ca">Cucurutxo de xocolata blanca</desc>
+    <desc lang="ca">Briox de galta de vedella</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/9/1698155238490_326x184.jpg"/>
   </programme>
-  <programme start="20261209155000 +0200" stop="20261209155900 +0200" channel="tv3cat">
+  <programme start="20261210155300 +0200" stop="20261210160200 +0200" channel="tv3cat">
     <title lang="ca">Cuines</title>
-    <desc lang="ca">Bacallà a la llauna amb mandarina</desc>
+    <desc lang="ca">Remolada de raves i recuit</desc>
     <icon src="https://img.3cat.cat/multimedia/jpg/0/9/1698155238490_326x184.jpg"/>
   </programme>
-  <programme start="20261209155900 +0200" stop="20261209164000 +0200" channel="tv3cat">
+  <programme start="20261210160200 +0200" stop="20261210164000 +0200" channel="tv3cat">
     <title lang="ca">Com si fos ahir</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1676977929474_326x184.jpg"/>
   </programme>
-  <programme start="20261209164000 +0200" stop="20261209171600 +0200" channel="tv3cat">
+  <programme start="20261210164000 +0200" stop="20261210171900 +0200" channel="tv3cat">
     <title lang="ca">La Riera</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/2/8/1472818695582_326x184.jpg"/>
   </programme>
-  <programme start="20261209171600 +0200" stop="20261209172500 +0200" channel="tv3cat">
+  <programme start="20261210171900 +0200" stop="20261210172800 +0200" channel="tv3cat">
     <title lang="ca">Sense títol</title>
-    <desc lang="ca">Escabetx de girgoles de castanyer</desc>
+    <desc lang="ca">Torradetes de mató amb albercoc</desc>
     <icon src="https://img.ccma.cat/multimedia/jpg/2/5/1653464509252.jpg"/>
   </programme>
-  <programme start="20261209172500 +0200" stop="20261209193100 +0200" channel="tv3cat">
+  <programme start="20261210172800 +0200" stop="20261210191300 +0200" channel="tv3cat">
     <title lang="ca">La Selva</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/4/1/1725541911214_326x184.jpg"/>
   </programme>
-  <programme start="20261209193100 +0200" stop="20261209203200 +0200" channel="tv3cat">
-    <title lang="ca">Fora de sèrie</title>
-    <desc lang="ca">Òscar Dalmau i Quim Monzó a "Fora de sèrie"</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/6/1474297410969_326x184.jpg"/>
+  <programme start="20261210191300 +0200" stop="20261210201500 +0200" channel="tv3cat">
+    <title lang="ca">Atrapa'm si pots</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/3/1700643646439_326x184.jpg"/>
   </programme>
-  <programme start="20261209203200 +0200" stop="20261209205200 +0200" channel="tv3cat">
-    <title lang="ca">Correspondències</title>
-    <desc lang="ca">Correspondències entre Luna Miguel i María Sánchez</desc>
-    <icon src="https://img.3cat.cat/multimedia/jpg/8/0/1590484694108_326x184.jpg"/>
+  <programme start="20261210201500 +0200" stop="20261210210000 +0200" channel="tv3cat">
+    <title lang="ca">Està passant</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/7/6/1757052591567_326x184.jpg"/>
   </programme>
-  <programme start="20261209205200 +0200" stop="20261209210000 +0200" channel="tv3cat">
-    <title lang="ca">Xarxa Natura</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1779099335763_326x184.jpg"/>
-  </programme>
-  <programme start="20261209210000 +0200" stop="20261209220300 +0200" channel="tv3cat">
+  <programme start="20261210210000 +0200" stop="20261210220500 +0200" channel="tv3cat">
     <title lang="ca">Telenotícies vespre</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/6/1758133761768_326x184.jpg"/>
   </programme>
-  <programme start="20261209220300 +0200" stop="20261209225400 +0200" channel="tv3cat">
-    <title lang="ca">Gran Nord</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/9/1588233175599_326x184.jpg"/>
+  <programme start="20261210220500 +0200" stop="20261210224500 +0200" channel="tv3cat">
+    <title lang="ca">Polònia</title>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/4/1789742207649_326x184.jpg"/>
   </programme>
-  <programme start="20261209225400 +0200" stop="20261209234600 +0200" channel="tv3cat">
-    <title lang="ca">Gran Nord</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/9/1588233175599_326x184.jpg"/>
+  <programme start="20261210224500 +0200" stop="20261210230300 +0200" channel="tv3cat">
+    <title lang="ca">Crackòvia</title>
+    <desc lang="ca">El Barça-City sense Lamine Yamal i amb King Haaland</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/7/4/1792415579747_326x184.jpg"/>
   </programme>
-  <programme start="20261209234600 +0200" stop="20261210003100 +0200" channel="tv3cat">
-    <title lang="ca">El suplent</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/1/1570462109314_326x184.jpg"/>
+  <programme start="20261210230300 +0200" stop="20261210234700 +0200" channel="tv3cat">
+    <title lang="ca">APM?</title>
+    <desc lang="ca">Nerea Sanfe, infiltrada a «La Renaixença» amb Joel Díaz de còmplice</desc>
+    <icon src="https://img.3cat.cat/multimedia/png/7/3/1694788403037_326x184.png"/>
   </programme>
-  <programme start="20261210003100 +0200" stop="20261210004400 +0200" channel="tv3cat">
-    <title lang="ca">Les Feres</title>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/9/1714484312199_326x184.jpg"/>
+  <programme start="20261210234700 +0200" stop="20261211003500 +0200" channel="tv3cat">
+    <title lang="ca">Nervi</title>
+    <desc lang="ca">Qui és el teu mirall? Amb Àngels Gonyalons</desc>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/4/1791196851941_326x184.jpg"/>
   </programme>
-  <programme start="20261210004400 +0200" stop="20261210023100 +0200" channel="tv3cat">
+  <programme start="20261211003500 +0200" stop="20261211022000 +0200" channel="tv3cat">
     <title lang="ca">Mésnit</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/7/2/1758101367527_326x184.jpg"/>
   </programme>
-  <programme start="20261210023100 +0200" stop="20261210040000 +0200" channel="tv3cat">
+  <programme start="20261211022000 +0200" stop="20261211040000 +0200" channel="tv3cat">
     <title lang="ca">Notícies 3CatInfo</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/9/0/1758059308809_326x184.jpg"/>
   </programme>
-  <programme start="20261210040000 +0200" stop="20261210045900 +0200" channel="tv3cat">
+  <programme start="20261211040000 +0200" stop="20261211045900 +0200" channel="tv3cat">
     <title lang="ca">Blues a l'estudi</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/3/8/1743747475683_326x184.jpg"/>
   </programme>
-  <programme start="20261210045900 +0200" stop="20261210055900 +0200" channel="tv3cat">
+  <programme start="20261211045900 +0200" stop="20261211055900 +0200" channel="tv3cat">
     <title lang="ca">Jazz a l'estudi</title>
     <icon src="https://img.3cat.cat/multimedia/jpg/6/5/1478775315856_326x184.jpg"/>
   </programme>
